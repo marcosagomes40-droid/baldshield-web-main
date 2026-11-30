@@ -41,6 +41,7 @@ import BlogPostComoEscolherProdutos from "./pages/blog/BlogPostComoEscolherProdu
 import BlogPostReaplicacaoProtetorSolar from "./pages/blog/BlogPostReaplicacaoProtetorSolar";
 import BlogPostNovembroAzul2026 from "@/pages/blog/BlogPostNovembroAzul2026";
 import BlogPostBaldShieldNossaHistoria from "@/pages/blog/BlogPostBaldShieldNossaHistoria";
+import BlogPostHealthyAging from "@/pages/blog/BlogPostHealthyAging";
 import BlogPostProtetorSolarCareca from "@/pages/blog/BlogPostProtetorSolarCareca";
 import { Toaster } from '@/components/ui/toaster';
 import { CartProvider } from '@/hooks/useCart.jsx';
@@ -94,6 +95,8 @@ function App() {
 
           {/* Blog */}
           <Route path="/blog" element={<BlogPage />} />
+
+
 
           <Route
             path="/blog/o-segredo-do-carvao-de-bambu"
@@ -222,6 +225,11 @@ function App() {
           <Route
           path="/blog/baldshield-nossa-historia-finalmente-ser-visto"
           element={<BlogPostBaldShieldNossaHistoria />}
+          />
+
+          <Route
+            path="/blog/envelhecimento-couro-cabeludo-healthy-aging"
+            element={<BlogPostHealthyAging />}
           />
 
           {/* 404 */}

@@ -6,6 +6,17 @@ import Footer from '@/components/Footer.jsx';
 
   const posts = [
 
+    {
+      slug: "/blog/envelhecimento-couro-cabeludo-healthy-aging",
+      title: "Envelhecer bem também começa pela cabeça.",
+      excerpt:
+        "Envelhecer bem não significa tentar parecer mais jovem. Significa cuidar de si em cada etapa da vida. Descubra como o tempo e a exposição solar transformam a pele do couro cabeludo e por que pequenos hábitos podem fazer diferença na construção de uma longevidade saudável.",
+      category: "Saúde & Bem-estar",
+      date: "30 nov. 2026",
+      isNew: true,
+      image:
+        "/Blog/envelhecimento-couro-cabeludo/blog-baldshield-envelhecimento-saudavel-couro-cabeludo.webp",
+    },
 
     {
       slug: "/blog/baldshield-nossa-historia-finalmente-ser-visto",
@@ -27,7 +38,7 @@ import Footer from '@/components/Footer.jsx';
         "Existem conversas que exigem coragem. Entenda a importância do diagnóstico precoce, da informação e do cuidado com a saúde masculina.",
       category: "Saúde Masculina",
       date: "02 nov. 2026",
-      isNew: true,
+      isNew: false,
       image:
         "/Blog/novembro-azul-2026/baldshield-novembro-azul-2026-coragem-saude-masculina.webp",
     },
