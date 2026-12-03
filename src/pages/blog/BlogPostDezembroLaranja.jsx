@@ -49,8 +49,8 @@ const BlogPostDezembroLaranja = () => {
   const subtitle = "Dezembro Laranja: um novo olhar sobre a proteção do couro cabeludo exposto.";
   const seoTitle = "Dezembro Laranja: proteção do couro cabeludo | BaldShield";
   const description = "Dezembro Laranja: conheça a importância da proteção solar do couro cabeludo exposto, da prevenção do câncer de pele e dos cuidados diários.";
-  const publishedDate = "2026-12-03";
-  const modifiedDate = "2026-12-03";
+  const publishedDate = "2026-12-03T18:09:11-03:00";
+  const modifiedDate = "2026-12-03T18:09:11-03:00";
   const category = "Saúde & Bem-estar";
 
   const images = {
@@ -146,9 +146,10 @@ const BlogPostDezembroLaranja = () => {
       "@id": canonical
     },
     image: Object.values(images).map((image) => ({
-      "@type": "ImageObject",
-      contentUrl: `${siteUrl}${image.src}`,
-      description: image.alt
+        "@type": "ImageObject",
+        url: `${siteUrl}${image.src}`,
+        contentUrl: `${siteUrl}${image.src}`,
+        description: image.alt
     })),
     about: [
       { "@type": "Thing", name: "Dezembro Laranja" },
