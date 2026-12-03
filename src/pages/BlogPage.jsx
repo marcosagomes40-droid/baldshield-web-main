@@ -36,7 +36,7 @@ import Footer from '@/components/Footer.jsx';
         "Nove meses de dedicação, escolhas e sonhos. Conheça a história de como nasceu a BaldShield, uma marca brasileira criada para quem sempre mereceu ser visto e cuidado.",
       category: "Nossa História",
       date: "13 nov. 2026",
-      isNew: true,
+      isNew: false,
       image:
         "/Blog/lancamento-baldshield-2026/blog-baldshield-capa-finalmente-ser-visto.webp",
     },
