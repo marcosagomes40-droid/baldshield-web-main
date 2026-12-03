@@ -5,6 +5,17 @@ import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 
   const posts = [
+   {
+      slug: "/blog/dezembro-laranja-protecao-couro-cabeludo",
+      title: "O laranja é a nossa cor. A proteção é o nosso propósito.",
+      excerpt:
+        "Dezembro Laranja: um novo olhar sobre a proteção do couro cabeludo exposto. Conheça a importância da fotoproteção, da prevenção do câncer de pele e dos hábitos de cuidado que devem permanecer durante todo o ano.",
+      category: "Saúde & Bem-estar",
+      date: "03 dez. 2026",
+      isNew: true,
+      image:
+        "/Blog/dezembro-laranja/blog-baldshield-dezembro-laranja-conscientizacao-prevencao-cancer-pele.webp",
+    },
 
     {
       slug: "/blog/envelhecimento-couro-cabeludo-healthy-aging",

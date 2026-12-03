@@ -32,13 +32,6 @@
   </url>
 
   <url>
-    <loc>https://www.baldshield.com/pre-launch</loc>
-    <lastmod>2026-07-23</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
-
-  <url>
     <loc>https://www.baldshield.com/embaixador</loc>
     <lastmod>2026-06-05</lastmod>
     <changefreq>monthly</changefreq>
@@ -80,10 +73,31 @@
     <priority>0.6</priority>
   </url>
 
-  <url>
+   <url>
     <loc>https://www.baldshield.com/blog</loc>
-    <lastmod>2026-11-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.baldshield.com/blog/dezembro-laranja-protecao-couro-cabeludo</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.baldshield.com/blog/envelhecimento-couro-cabeludo-healthy-aging</loc>
+    <lastmod>2026-11-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://www.baldshield.com/blog/couro-cabeludo-exposto-skincare-scalp-care</loc>
+    <lastmod>2026-08-19</lastmod>
+    <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
 

@@ -42,6 +42,7 @@ import BlogPostReaplicacaoProtetorSolar from "./pages/blog/BlogPostReaplicacaoPr
 import BlogPostNovembroAzul2026 from "@/pages/blog/BlogPostNovembroAzul2026";
 import BlogPostBaldShieldNossaHistoria from "@/pages/blog/BlogPostBaldShieldNossaHistoria";
 import BlogPostHealthyAging from "@/pages/blog/BlogPostHealthyAging";
+import BlogPostDezembroLaranja from "@/pages/blog/BlogPostDezembroLaranja";
 import BlogPostProtetorSolarCareca from "@/pages/blog/BlogPostProtetorSolarCareca";
 import { Toaster } from '@/components/ui/toaster';
 import { CartProvider } from '@/hooks/useCart.jsx';
@@ -230,6 +231,11 @@ function App() {
           <Route
             path="/blog/envelhecimento-couro-cabeludo-healthy-aging"
             element={<BlogPostHealthyAging />}
+          />
+
+          <Route
+            path="/blog/dezembro-laranja-protecao-couro-cabeludo"
+            element={<BlogPostDezembroLaranja />}
           />
 
           {/* 404 */}
