@@ -2,10 +2,10 @@
 import React, { useEffect, useState } from "react";
 import { X } from "lucide-react";
 
-const STORAGE_KEY = "baldshield_blackfriday_2026_seen";
+const STORAGE_KEY = "baldshield_daily_launch_2026_seen";
 
-const BOLD_URL =
-  "https://loja.baldshield.com/products/kit-baldshield-bold";
+const DAILY_URL =
+  "https://loja.baldshield.com/produtos/kit-baldshield-daily/";
 
 const VipFloatingModal = () => {
   const [isVisible, setIsVisible] = useState(false);
@@ -34,9 +34,9 @@ const VipFloatingModal = () => {
       className="fixed inset-0 z-[9999] flex items-center justify-center bg-black/80 px-4 py-6 backdrop-blur-sm"
       role="dialog"
       aria-modal="true"
-      aria-label="Black Friday BaldShield"
+      aria-label="Lançamento BaldShield DAILY"
     >
-      <div className="relative w-full max-w-4xl">
+      <div className="relative w-full max-w-sm md:max-w-4xl">
         <button
           type="button"
           onClick={closeModal}
@@ -47,16 +47,23 @@ const VipFloatingModal = () => {
         </button>
 
         <a
-          href={BOLD_URL}
+          href={DAILY_URL}
           onClick={closeModal}
           className="block overflow-hidden rounded-2xl border border-primary/30 shadow-[0_0_60px_rgba(255,115,0,0.25)]"
-          aria-label="Comprar Kit BOLD na Black Friday"
+          aria-label="Conheça o Kit BaldShield DAILY"
         >
-          <img
-            src="/black-friday-bold-2026.png"
-            alt="Black Friday BaldShield. Kit BOLD com 15% de desconto."
-            className="block max-h-[85vh] w-full object-contain"
-          />
+          <picture>
+            <source
+              media="(max-width: 767px)"
+              srcSet="/baldshield-daily-lancamento-popup-mobile.webp"
+            />
+
+            <img
+              src="/baldshield-daily-lancamento-popup-desktop.webp"
+              alt="Novo lançamento BaldShield DAILY. Hidratação e proteção onde você estiver. Conheça o DAILY."
+              className="block max-h-[85vh] w-full object-contain"
+            />
+          </picture>
         </a>
       </div>
     </div>
