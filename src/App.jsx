@@ -43,6 +43,7 @@ import BlogPostNovembroAzul2026 from "@/pages/blog/BlogPostNovembroAzul2026";
 import BlogPostBaldShieldNossaHistoria from "@/pages/blog/BlogPostBaldShieldNossaHistoria";
 import BlogPostHealthyAging from "@/pages/blog/BlogPostHealthyAging";
 import BlogPostDezembroLaranja from "@/pages/blog/BlogPostDezembroLaranja";
+import BlogPostSummerVacation from "@/pages/blog/BlogPostSummerVacation";
 import BlogPostProtetorSolarCareca from "@/pages/blog/BlogPostProtetorSolarCareca";
 import { Toaster } from '@/components/ui/toaster';
 import { CartProvider } from '@/hooks/useCart.jsx';
@@ -236,6 +237,11 @@ function App() {
           <Route
             path="/blog/dezembro-laranja-protecao-couro-cabeludo"
             element={<BlogPostDezembroLaranja />}
+          />
+
+          <Route
+            path="/blog/o-cuidado-nao-tira-ferias"
+            element={<BlogPostSummerVacation />}
           />
 
           {/* 404 */}

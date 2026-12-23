@@ -5,7 +5,20 @@ import Header from '@/components/Header.jsx';
 import Footer from '@/components/Footer.jsx';
 
   const posts = [
-   {
+    
+    {
+      slug: "/blog/o-cuidado-nao-tira-ferias",
+      title: "O cuidado não tira férias.",
+      excerpt:
+        "O verão é tempo de liberdade, descanso e novas experiências. Descubra como pequenos hábitos de autocuidado podem acompanhar você em qualquer destino. Afinal, o cuidado não tira férias.",
+      category: "Saúde & Bem-estar",
+      date: "23 dez. 2026",
+      isNew: true,
+      image:
+        "/Blog/o-cuidado-nao-tira-ferias/blog-baldshield-o-cuidado-nao-tira-ferias.webp",
+    },
+   
+    {
       slug: "/blog/dezembro-laranja-protecao-couro-cabeludo",
       title: "O laranja é a nossa cor. A proteção é o nosso propósito.",
       excerpt:
@@ -24,7 +37,7 @@ import Footer from '@/components/Footer.jsx';
         "Envelhecer bem não significa tentar parecer mais jovem. Significa cuidar de si em cada etapa da vida. Descubra como o tempo e a exposição solar transformam a pele do couro cabeludo e por que pequenos hábitos podem fazer diferença na construção de uma longevidade saudável.",
       category: "Saúde & Bem-estar",
       date: "30 nov. 2026",
-      isNew: true,
+      isNew: false,
       image:
         "/Blog/envelhecimento-couro-cabeludo/blog-baldshield-envelhecimento-saudavel-couro-cabeludo.webp",
     },
